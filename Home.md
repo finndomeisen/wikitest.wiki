@@ -1,6 +1,6 @@
 # ⭐ Stern des Südens – FC Bayern München Hymne  
 
-![FC Bayern Logo](https://upload.wikimedia.org/wikipedia/commons/1/1e/FC_Bayern_München_logo_%282017%29.svg)  
+![FC Bayern Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg/1200px-FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg.png)  
 
 ## 🎵 Liedtext  
 

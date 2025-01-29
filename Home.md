@@ -44,8 +44,5 @@ Bayern München! Deutscher Meister! Bis in alle Ewigkeit!
 
 ![Thomas Müller](https://image.gala.de/24121186/t/r1/v6/w960/r0.6667/-/thomas-mueller.jpg)  
 
----
-
-© FC Bayern München – Alle Rechte vorbehalten.  
 
 

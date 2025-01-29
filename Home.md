@@ -28,7 +28,8 @@ In dieser Anleitung lernst du, wie du ein GitHub Wiki erstellst und darin deinen
    - Kopiere die Bild-URL aus deinem Gist.  
    - Füge das Bild mit Markdown ein:  
 
-     [Thomas Müller](https://image.gala.de/24121186/t/r1/v6/w960/r0.6667/-/thomas-mueller.jpg)
+![Thomas Müller](https://image.gala.de/24121186/t/r1/v6/w960/r0.6667/-/thomas-mueller.jpg)
+
 
 ## Fazit  
 Du hast erfolgreich ein GitHub Wiki eingerichtet und mit Inhalten aus einem Gist befüllt. Jetzt kannst du dein Wiki weiter ausbauen und für Dokumentationen nutzen.

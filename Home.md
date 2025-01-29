@@ -1,35 +1,36 @@
-# GitHub Wiki einrichten und mit Gist-Inhalten befüllen
+# Stern des Südens – FC Bayern München Hymne
 
-## Ziel  
-In dieser Anleitung lernst du, wie du ein GitHub Wiki erstellst und darin deinen Beispielcode sowie ein Bild aus einem Gist integrierst.
+![FC Bayern Logo](https://upload.wikimedia.org/wikipedia/commons/1/1e/FC_Bayern_München_logo_%282017%29.svg)
 
-## Schritt 1: GitHub Wiki erstellen  
+## Liedtext
 
-1. **Neues Repository erstellen**  
-   - Gehe auf [GitHub](https://github.com/) und erstelle ein neues Repository mit dem Namen `wikitest`.  
-   - Setze die Sichtbarkeit auf `public` oder `private`.  
-   - Klicke auf `Create repository`.
+### **Refrain:**
+Welcher Münchner liebt nicht diesen Klang,  
+wenn die Bayern stürmen auf den Rasen ran?  
+Ja, dann weiß ein jeder in dem Land,  
+hier regiert der FCB!
 
-2. **Wiki aktivieren**  
-   - Navigiere zum Tab `Wiki` und klicke auf `Create the first page`.  
-   - Füge eine kurze Beschreibung hinzu und speichere die Seite.
+**Stern des Südens, du wirst niemals untergehn,**  
+weil wir in guten wie in schlechten Zeiten zu dir stehn.  
+FC Bayern, Deutscher Meister, ja so heißt er,  
+uns're Liebe, uns're Mannschaft, unser Stolz – FCB!
 
-## Schritt 2: Beispielcode und Bild aus Gist einfügen  
+### **Strophe 1:**
+Ob Bundesliga, Pokal oder Champions League,  
+ja, da gibt es nur ein Team, das jeden Gegner besiegt.  
+Ob nun Mailand, Madrid oder London, Paris,  
+Jeder weiß ganz genau, dass der FC Bayern der Beste ist!
 
-1. **Beispielcode aus Gist integrieren**  
-   - Öffne das Gist unter:  
-     [https://gist.github.com/finndomeisen/810f429998e0a308219b7bc1a3390d32](https://gist.github.com/finndomeisen/810f429998e0a308219b7bc1a3390d32)  
-   - Kopiere die Gist-URL und binde den Code mit folgendem Snippet ein:  
-     ```html
-     <script src="https://gist.github.com/finndomeisen/810f429998e0a308219b7bc1a3390d32.js"></script>
-     ```
+### **Refrain wiederholen**
 
-2. **Bild aus Gist hinzufügen**  
-   - Kopiere die Bild-URL aus deinem Gist.  
-   - Füge das Bild mit Markdown ein:  
+## Über das Lied
+
+„Stern des Südens“ ist die offizielle Hymne des FC Bayern München. Sie wurde 1998 von Willy Astor geschrieben und hat sich seitdem als feste Stadionhymne etabliert. Vor jedem Heimspiel wird sie in der Allianz Arena gespielt und von den Fans mitgesungen.
+
+---
+
+*© FC Bayern München – Alle Rechte vorbehalten.*
 
 ![Thomas Müller](https://image.gala.de/24121186/t/r1/v6/w960/r0.6667/-/thomas-mueller.jpg)
 
 
-## Fazit  
-Du hast erfolgreich ein GitHub Wiki eingerichtet und mit Inhalten aus einem Gist befüllt. Jetzt kannst du dein Wiki weiter ausbauen und für Dokumentationen nutzen.

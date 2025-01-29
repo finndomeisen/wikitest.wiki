@@ -4,9 +4,38 @@
 
 
 
-## 🔗 Link zum Gist
+## 🔗 Gist
 
 https://gist.github.com/810f429998e0a308219b7bc1a3390d32.git
+
+### Mein Beispiel:
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine Webseite</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Willkommen auf meiner Webseite</h1>
+    <p>Dies ist ein einfaches HTML-Grundgerüst für ein GitHub Gist.</p>
+    <img src="https://image.gala.de/24121186/t/r1/v6/w960/r0.6667/-/thomas-mueller.jpg" alt="Thomas Müller">
+</body>
+</html>
+
+
 
 ---
 

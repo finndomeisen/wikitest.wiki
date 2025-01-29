@@ -4,24 +4,27 @@
 
 ## Liedtext
 
-### **Refrain:**
-Welcher Münchner liebt nicht diesen Klang,  
-wenn die Bayern stürmen auf den Rasen ran?  
-Ja, dann weiß ein jeder in dem Land,  
-hier regiert der FCB!
+FC Bayern, Stern des Südens,
+du wirst niemals untergeh‘n,
+weil wir in guten wie in schlechten Zeiten zueinander steh’n.
+FC Bayern, Deutscher Meister, ja, so heißt er, mein Verein.
+Ja, so war es und so ist es und so wird es immer sein!
+Wo wird lauschend angegriffen, wo wird täglich spioniert?
+Wo ist Presse, wo ist Rummel, wo wird immer diskutiert?
+Wer spielt in jedem Stadion vor ausverkauftem Haus?
+Wer hält den großen Druck der Gegner stets aufs Neue aus?
+FC Bayern, Stern des Südens,
+du wirst niemals untergeh‘n,
+weil wir in guten wie in schlechten Zeiten zueinander steh’n.
+FC Bayern, Deutscher Meister, ja, so heißt er, mein Verein.
+Ja, so war es und so ist es und so wird es immer sein!
+Ob Bundesliga, im Pokal oder Champions League,
+ja gibt es denn was Schöneres als einen Bayern-Sieg?
+Hier ist Leben, hier ist Liebe, hier ist Freude und auch Leid.
+Bayern München!
+Deutscher Meister!
+Bis in alle Ewigkeit!
 
-**Stern des Südens, du wirst niemals untergehn,**  
-weil wir in guten wie in schlechten Zeiten zu dir stehn.  
-FC Bayern, Deutscher Meister, ja so heißt er,  
-uns're Liebe, uns're Mannschaft, unser Stolz – FCB!
-
-### **Strophe 1:**
-Ob Bundesliga, Pokal oder Champions League,  
-ja, da gibt es nur ein Team, das jeden Gegner besiegt.  
-Ob nun Mailand, Madrid oder London, Paris,  
-Jeder weiß ganz genau, dass der FC Bayern der Beste ist!
-
-### **Refrain wiederholen**
 
 ## Über das Lied
 

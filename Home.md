@@ -2,11 +2,13 @@
 
 ![FC Bayern Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg/1200px-FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg.png)  
 
+
+
 ## 🔗 Link zum Gist
 
 https://gist.github.com/810f429998e0a308219b7bc1a3390d32.git
 
-
+---
 
 ## 🎵 Liedtext  
 
@@ -30,7 +32,9 @@ ja gibt es denn was Schöneres als einen Bayern-Sieg?
 Hier ist Leben, hier ist Liebe, hier ist Freude und auch Leid.  
 Bayern München! Deutscher Meister! Bis in alle Ewigkeit!  
 
+
 ---
+
 
 ## 🎥 Video  
 
